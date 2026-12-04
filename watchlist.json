@@ -1,0 +1,134 @@
+{
+ "_note": "People/funds whose ANY open-market buy triggers an urgent alert (no $ minimum). Matched by exact SEC CIK. Every CIK here was verified against data.sec.gov on 2026-12-04. Add more with the CIK from EDGAR; 'name_contains' also works but can false-match.",
+ "people": [
+  {
+   "label": "Bill Gates / Cascade Investment",
+   "owner_ciks": [
+    "1052192",
+    "902012"
+   ]
+  },
+  {
+   "label": "Warren Buffett / Berkshire Hathaway",
+   "owner_ciks": [
+    "315090",
+    "1067983"
+   ]
+  },
+  {
+   "label": "Carl Icahn",
+   "owner_ciks": [
+    "921669"
+   ]
+  },
+  {
+   "label": "Elon Musk",
+   "owner_ciks": [
+    "1494730"
+   ]
+  },
+  {
+   "label": "Bill Ackman / Pershing Square",
+   "owner_ciks": [
+    "1336528"
+   ]
+  },
+  {
+   "label": "Jamie Dimon",
+   "owner_ciks": [
+    "1195345"
+   ]
+  },
+  {
+   "label": "Larry Ellison",
+   "owner_ciks": [
+    "901999"
+   ]
+  },
+  {
+   "label": "Michael Dell",
+   "owner_ciks": [
+    "908724"
+   ]
+  },
+  {
+   "label": "Dan Loeb",
+   "owner_ciks": [
+    "1300345"
+   ]
+  },
+  {
+   "label": "Jeff Bezos",
+   "owner_ciks": [
+    "1043298"
+   ]
+  },
+  {
+   "label": "Jensen Huang",
+   "owner_ciks": [
+    "1197649"
+   ]
+  },
+  {
+   "label": "Mark Zuckerberg",
+   "owner_ciks": [
+    "1548760"
+   ]
+  },
+  {
+   "label": "Ken Griffin",
+   "owner_ciks": [
+    "1255159"
+   ]
+  },
+  {
+   "label": "Paul Pelosi (only when he is a company insider; NOT congressional trades)",
+   "owner_ciks": [
+    "1470019"
+   ]
+  },
+  {
+   "label": "Nelson Peltz / Trian (activist)",
+   "owner_ciks": [
+    "928265",
+    "1345471",
+    "1345472"
+   ]
+  },
+  {
+   "label": "Starboard Value (activist)",
+   "owner_ciks": [
+    "1517137"
+   ]
+  },
+  {
+   "label": "Elliott Management (activist)",
+   "owner_ciks": [
+    "1791786",
+    "904495"
+   ]
+  },
+  {
+   "label": "ValueAct Capital (activist)",
+   "owner_ciks": [
+    "1351069"
+   ]
+  },
+  {
+   "label": "Jana Partners (activist)",
+   "owner_ciks": [
+    "1159159",
+    "1998597"
+   ]
+  }
+ ],
+ "muted": [
+  {
+   "label": "Saba Capital (frequent small closed-end-fund buys)",
+   "owner_ciks": [
+    "1510281"
+   ]
+  }
+ ],
+ "_muted_note": "Filers in 'muted' never alert unless they are also on the watchlist. Matched by exact SEC CIK."
+}
