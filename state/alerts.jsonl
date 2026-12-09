@@ -41,3 +41,9 @@
 {"accession": "0001189422-26-000037", "accepted": "2026-12-09T11:50:31-05:00", "ticker": "LKFN", "issuer": "LAKELAND FINANCIAL CORP", "owners": ["WELCH M SCOTT"], "value": 277999.5, "watchlist": null}
 {"accession": "0002061858-26-000009", "accepted": "2026-12-09T12:54:19-05:00", "ticker": "BULL", "issuer": "Webull Corp", "owners": ["Wang Anquan"], "value": 777500.0, "watchlist": null}
 {"accession": "0000950103-26-019036", "accepted": "2026-12-09T15:06:39-05:00", "ticker": "NE", "issuer": "Noble Corp plc", "owners": ["APMH Invest A/S"], "value": 35873662.2, "watchlist": null}
+{"accession": "0001666120-26-000051", "accepted": "2026-12-09T16:02:42-05:00", "ticker": "TEAM", "issuer": "Atlassian Corp", "owners": ["Cannon-Brookes Michael"], "value": 1875349.48, "watchlist": null}
+{"accession": "0001193125-26-492035", "accepted": "2026-12-09T16:05:07-05:00", "ticker": "PNNT", "issuer": "PENNANTPARK INVESTMENT CORP", "owners": ["PENN ARTHUR H"], "value": 317966.0, "watchlist": null}
+{"accession": "0001378405-26-000007", "accepted": "2026-12-09T16:12:01-05:00", "ticker": "DEI", "issuer": "Douglas Emmett Inc", "owners": ["Kaplan Jordan L"], "value": 999735.0, "watchlist": null}
+{"accession": "0001378404-26-000005", "accepted": "2026-12-09T16:12:44-05:00", "ticker": "DEI", "issuer": "Douglas Emmett Inc", "owners": ["Panzer Kenneth M"], "value": 999735.0, "watchlist": null}
+{"accession": "0000766792-26-000016", "accepted": "2026-12-09T16:14:16-05:00", "ticker": "CVV", "issuer": "CVD EQUIPMENT CORP", "owners": ["AFRICK ANDREW"], "value": 404035.3, "watchlist": null}
+{"accession": "0002022936-26-000022", "accepted": "2026-12-09T16:49:47-05:00", "ticker": "PAM", "issuer": "Pampa Energy Inc.", "owners": ["Mindlin Marcos Marcelo"], "value": 552061.44, "watchlist": null}
