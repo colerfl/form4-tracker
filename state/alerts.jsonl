@@ -39,3 +39,4 @@
 {"accession": "0001236030-26-000010", "accepted": "2026-12-09T08:12:05-05:00", "ticker": "CVM", "issuer": "CEL SCI CORP", "owners": ["KERSTEN GEERT R"], "value": 500000.0, "watchlist": null}
 {"accession": "0000935596-26-000036", "accepted": "2026-12-09T08:48:09-05:00", "ticker": "DGICA", "issuer": "DONEGAL GROUP INC", "owners": ["DONEGAL MUTUAL INSURANCE CO"], "value": 355817.0, "watchlist": null}
 {"accession": "0001189422-26-000037", "accepted": "2026-12-09T11:50:31-05:00", "ticker": "LKFN", "issuer": "LAKELAND FINANCIAL CORP", "owners": ["WELCH M SCOTT"], "value": 277999.5, "watchlist": null}
+{"accession": "0002061858-26-000009", "accepted": "2026-12-09T12:54:19-05:00", "ticker": "BULL", "issuer": "Webull Corp", "owners": ["Wang Anquan"], "value": 777500.0, "watchlist": null}
