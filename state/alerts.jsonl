@@ -60,3 +60,7 @@
 {"accession": "0000764065-26-000121", "accepted": "2026-12-10T11:13:07-05:00", "ticker": "CLF", "issuer": "CLEVELAND-CLIFFS INC.", "owners": ["Goncalves Celso L Jr"], "value": 1104040.0, "watchlist": null}
 {"accession": "0000764065-26-000123", "accepted": "2026-12-10T11:14:35-05:00", "ticker": "CLF", "issuer": "CLEVELAND-CLIFFS INC.", "owners": ["GONCALVES LOURENCO"], "value": 1112870.0, "watchlist": null}
 {"accession": "0001045463-26-000028", "accepted": "2026-12-10T11:58:53-05:00", "ticker": "PRTA", "issuer": "PROTHENA CORP PUBLIC LTD CO", "owners": ["SCULLY WILLIAM P"], "value": 732033.0, "watchlist": null}
+{"accession": "0001628280-26-078400", "accepted": "2026-12-10T16:10:36-05:00", "ticker": "OIG", "issuer": "Orion180 Insurance Group Inc.", "owners": ["DEUTSCH ROBERT V"], "value": 285852.15, "watchlist": null}
+{"accession": "0001193125-26-493222", "accepted": "2026-12-10T16:15:13-05:00", "ticker": "TEN", "issuer": "TSAKOS ENERGY NAVIGATION LTD", "owners": ["TSAKOS NIKOLAOS"], "value": 403891.78, "watchlist": null}
+{"accession": "0001182684-26-000030", "accepted": "2026-12-10T16:24:10-05:00", "ticker": "TXO", "issuer": "TXO Partners, L.P.", "owners": ["SIMPSON BOB R"], "value": 774751.07, "watchlist": null}
+{"accession": "0001666120-26-000052", "accepted": "2026-12-10T16:38:45-05:00", "ticker": "TEAM", "issuer": "Atlassian Corp", "owners": ["Cannon-Brookes Michael"], "value": 1838419.55, "watchlist": null}
