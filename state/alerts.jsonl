@@ -76,3 +76,7 @@
 {"accession": "0001628280-26-078546", "accepted": "2026-12-11T10:46:25-05:00", "ticker": "BORR", "issuer": "Borr Drilling Ltd", "owners": ["Vaaler Magnus"], "value": 913000.0, "watchlist": null}
 {"accession": "0002141866-26-000010", "accepted": "2026-12-11T11:35:38-05:00", "ticker": "TISI", "issuer": "TEAM INC", "owners": ["Roeder Clinton William"], "value": 275311.6, "watchlist": null}
 {"accession": "0001193125-26-494199", "accepted": "2026-12-11T13:44:45-05:00", "ticker": "SF", "issuer": "STIFEL FINANCIAL CORP", "owners": ["KRUSZEWSKI RONALD J"], "value": 1000000.0, "watchlist": null}
+{"accession": "0001493152-26-056383", "accepted": "2026-12-11T16:01:20-05:00", "ticker": "GAME", "issuer": "GameSquare Holdings, Inc.", "owners": ["Porter Stuart D"], "value": 516800.0, "watchlist": null}
+{"accession": "0001193125-26-494443", "accepted": "2026-12-11T16:06:55-05:00", "ticker": "SUPA", "issuer": "Superplanet, Inc.", "owners": ["Metaplanet Holdings, Inc.", "Metaplanet Inc."], "value": 2500000.0, "watchlist": null}
+{"accession": "0001225208-26-009592", "accepted": "2026-12-11T16:13:31-05:00", "ticker": "VYLR", "issuer": "Vylor Inc.", "owners": ["Kalathur Rajesh"], "value": 502342.78, "watchlist": null}
+{"accession": "0000900199-26-000003", "accepted": "2026-12-11T16:45:34-05:00", "ticker": "GAIIX", "issuer": "Gladstone Alternative Income Fund", "owners": ["GLADSTONE DAVID", "Gladstone Companies, Inc."], "value": 413524.33, "watchlist": null}
