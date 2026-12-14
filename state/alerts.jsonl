@@ -85,3 +85,5 @@
 {"accession": "0001183010-26-000080", "accepted": "2026-12-11T17:36:27-05:00", "ticker": "LEE", "issuer": "LEE ENTERPRISES, Inc", "owners": ["Hoffmann David Henry"], "value": 260713.6, "watchlist": null}
 {"accession": "0001213900-26-129023", "accepted": "2026-12-11T17:54:01-05:00", "ticker": "NKLR", "issuer": "Terra Innovatum Global N.V.", "owners": ["Petruzzi Alessandro", "Cherubini Marco"], "value": 740583.37, "watchlist": null}
 {"accession": "0001104659-26-136732", "accepted": "2026-12-14T06:42:14-05:00", "ticker": "ECX", "issuer": "ECARX Holdings Inc.", "owners": ["Shen Ziyu"], "value": 948560.58, "watchlist": null}
+{"accession": "0001540655-26-000045", "accepted": "2026-12-14T07:45:38-05:00", "ticker": "MTDR", "issuer": "Matador Resources Co", "owners": ["Foran Joseph Wm"], "value": 641640.0, "watchlist": null}
+{"accession": "0001193125-26-495264", "accepted": "2026-12-14T08:00:06-05:00", "ticker": "QSI", "issuer": "Quantum-Si Inc", "owners": ["Kummeth Charles R."], "value": 981545.9, "watchlist": null}
