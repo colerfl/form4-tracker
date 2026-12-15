@@ -107,3 +107,7 @@
 {"accession": "0001732485-26-000004", "accepted": "2026-12-15T11:39:13-05:00", "ticker": "CHMG", "issuer": "CHEMUNG FINANCIAL CORP", "owners": ["STREETER JEFFREY B"], "value": 423132.39, "watchlist": null}
 {"accession": "0001193125-26-497465", "accepted": "2026-12-15T16:05:06-05:00", "ticker": "PROK", "issuer": "PROKIDNEY CORP.", "owners": ["Legorreta Pablo G."], "value": 28749997.9, "watchlist": null}
 {"accession": "0001628280-26-079293", "accepted": "2026-12-15T16:08:23-05:00", "ticker": "TFIN", "issuer": "Triumph Financial, Inc.", "owners": ["Sepulveda Carlos M"], "value": 1497300.0, "watchlist": null}
+{"accession": "0001666120-26-000055", "accepted": "2026-12-15T16:09:31-05:00", "ticker": "TEAM", "issuer": "Atlassian Corp", "owners": ["Cannon-Brookes Michael"], "value": 1687443.37, "watchlist": null}
+{"accession": "0001104659-26-137350", "accepted": "2026-12-15T16:23:39-05:00", "ticker": "HOOD", "issuer": "Robinhood Markets, Inc.", "owners": ["Malka Meyer"], "value": 14941776.6, "watchlist": null}
+{"accession": "0001628280-26-079346", "accepted": "2026-12-15T16:50:40-05:00", "ticker": "GEV", "issuer": "GE Vernova Inc.", "owners": ["ANGEL STEPHEN F"], "value": 1043095.8, "watchlist": null}
+{"accession": "0001104659-26-137398", "accepted": "2026-12-15T17:00:17-05:00", "ticker": "LADR", "issuer": "Ladder Capital Corp", "owners": ["Durst Douglas"], "value": 883900.0, "watchlist": null}
