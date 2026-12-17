@@ -146,3 +146,7 @@
 {"accession": "0002116336-26-000004", "accepted": "2026-12-17T13:15:42-05:00", "ticker": "VDTA", "issuer": "Vertical Data Inc.", "owners": ["Soni Deven"], "value": 251001.0, "watchlist": null}
 {"accession": "0000900199-26-000005", "accepted": "2026-12-17T14:40:21-05:00", "ticker": "GAIIX", "issuer": "Gladstone Alternative Income Fund", "owners": ["GLADSTONE DAVID", "Gladstone Companies, Inc."], "value": 310430.18, "watchlist": null}
 {"accession": "0002069822-26-000002", "accepted": "2026-12-17T14:52:49-05:00", "ticker": "JMIA", "issuer": "Jumia Technologies AG", "owners": ["Hiridjee Hassanein Shahreza"], "value": 1312110.0, "watchlist": null}
+{"accession": "0001193125-26-501350", "accepted": "2026-12-17T16:15:07-05:00", "ticker": "TEN", "issuer": "TSAKOS ENERGY NAVIGATION LTD", "owners": ["TSAKOS NIKOLAOS"], "value": 414621.0, "watchlist": null}
+{"accession": "0001654954-26-010638", "accepted": "2026-12-17T16:19:37-05:00", "ticker": "TSSI", "issuer": "TSS, Inc.", "owners": ["Woodward Peter H"], "value": 288500.0, "watchlist": null}
+{"accession": "0001581760-26-000219", "accepted": "2026-12-17T16:29:59-05:00", "ticker": "LIF", "issuer": "Life360, Inc.", "owners": ["Antonoff Lauren"], "value": 515700.0, "watchlist": null}
+{"accession": "0000902664-26-004882", "accepted": "2026-12-17T16:30:35-05:00", "ticker": "PYYX", "issuer": "PYXUS INTERNATIONAL, INC.", "owners": ["Owl Creek Asset Management, L.P.", "ALTMAN JEFFREY A"], "value": 14750507.5, "watchlist": null}
