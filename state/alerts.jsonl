@@ -210,3 +210,7 @@
 {"accession": "0002162082-26-000010", "accepted": "2026-12-23T11:43:10-05:00", "ticker": "GAIA", "issuer": "GAIA, INC", "owners": ["Carson, LLC", "Momentis, LLC", "Carson Group, Inc.", "Omani R. Carson Living Trust", "Jeanine M. Carson Living Trust", "Carson Omani Rose", "Carson Jeanine Marie"], "value": 354586.76, "watchlist": null}
 {"accession": "0001104659-26-140490", "accepted": "2026-12-23T12:35:25-05:00", "ticker": "ESOA", "issuer": "Energy Services of America CORP", "owners": ["REYNOLDS MARSHALL T"], "value": 865000.0, "watchlist": null}
 {"accession": "0001493152-26-058093", "accepted": "2026-12-23T14:30:05-05:00", "ticker": "RCT", "issuer": "RedCloud Holdings plc", "owners": ["Senn Nikolaus Beat"], "value": 398233.5, "watchlist": null}
+{"accession": "0001709630-26-000007", "accepted": "2026-12-23T16:11:17-05:00", "ticker": "GLNG", "issuer": "GOLAR LNG LTD", "owners": ["Troim Tor Olav"], "value": 4522000.0, "watchlist": null}
+{"accession": "0002117342-26-000004", "accepted": "2026-12-23T16:11:57-05:00", "ticker": "GLNG", "issuer": "GOLAR LNG LTD", "owners": ["Staubo Karl Fredrik"], "value": 675000.0, "watchlist": null}
+{"accession": "0001437749-26-040674", "accepted": "2026-12-23T16:15:25-05:00", "ticker": "NXRT", "issuer": "NexPoint Residential Trust, Inc.", "owners": ["DONDERO JAMES D"], "value": 270089.37, "watchlist": null}
+{"accession": "0001651747-26-000003", "accepted": "2026-12-23T16:21:26-05:00", "ticker": "PML", "issuer": "PIMCO MUNICIPAL INCOME FUND II", "owners": ["HAMMER DAVID S"], "value": 321250.0, "watchlist": null}
