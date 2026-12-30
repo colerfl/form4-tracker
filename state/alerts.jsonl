@@ -246,3 +246,5 @@
 {"accession": "0002011620-26-000008", "accepted": "2026-12-30T09:53:14-05:00", "ticker": "LEE", "issuer": "LEE ENTERPRISES, Inc", "owners": ["Quint Digital Ltd"], "value": 347627.45, "watchlist": null}
 {"accession": "0001045463-26-000033", "accepted": "2026-12-30T12:00:03-05:00", "ticker": "PRTA", "issuer": "PROTHENA CORP PUBLIC LTD CO", "owners": ["SCULLY WILLIAM P"], "value": 371105.0, "watchlist": null}
 {"accession": "0000874238-26-000130", "accepted": "2026-12-30T14:10:50-05:00", "ticker": "STRL", "issuer": "STERLING INFRASTRUCTURE, INC.", "owners": ["ROSE B ANDREW"], "value": 296606.8, "watchlist": null}
+{"accession": "0001493152-26-058850", "accepted": "2026-12-30T16:05:28-05:00", "ticker": "VRNO", "issuer": "Verano Holdings Corp.", "owners": ["Archos George Peter"], "value": 1285000.0, "watchlist": null}
+{"accession": "0001104659-26-141698", "accepted": "2026-12-30T16:15:15-05:00", "ticker": "SJT", "issuer": "SAN JUAN BASIN ROYALTY TRUST", "owners": ["OLIVER ERIC L", "SoftVest, LP", "SoftVest GP I, LLC"], "value": 737199.38, "watchlist": null}
