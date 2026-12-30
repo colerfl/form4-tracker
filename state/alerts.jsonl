@@ -243,3 +243,4 @@
 {"accession": "0001104659-26-141426", "accepted": "2026-12-29T19:09:34-05:00", "ticker": "PAVM", "issuer": "PAVmed Inc.", "owners": ["Tasso Partners, LLC"], "value": 1014750.0, "watchlist": null}
 {"accession": "0001140361-26-049789", "accepted": "2026-12-29T20:02:09-05:00", "ticker": "XRPN", "issuer": "Evernorth Holdings Inc.", "owners": ["SBI Holdings USA, Inc.", "SBI Holdings, Inc."], "value": 4306954.64, "watchlist": null}
 {"accession": "0001628280-26-081463", "accepted": "2026-12-30T08:43:29-05:00", "ticker": "BORR", "issuer": "Borr Drilling Ltd", "owners": ["Troim Tor Olav"], "value": 18200000.0, "watchlist": null}
+{"accession": "0002011620-26-000008", "accepted": "2026-12-30T09:53:14-05:00", "ticker": "LEE", "issuer": "LEE ENTERPRISES, Inc", "owners": ["Quint Digital Ltd"], "value": 347627.45, "watchlist": null}
