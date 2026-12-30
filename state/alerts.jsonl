@@ -241,3 +241,4 @@
 {"accession": "0001651747-26-000005", "accepted": "2026-12-29T17:24:09-05:00", "ticker": "PML", "issuer": "PIMCO MUNICIPAL INCOME FUND II", "owners": ["HAMMER DAVID S"], "value": 318800.0, "watchlist": null}
 {"accession": "0001666120-26-000064", "accepted": "2026-12-29T17:55:33-05:00", "ticker": "TEAM", "issuer": "Atlassian Corp", "owners": ["Cannon-Brookes Michael"], "value": 1709445.57, "watchlist": null}
 {"accession": "0001104659-26-141426", "accepted": "2026-12-29T19:09:34-05:00", "ticker": "PAVM", "issuer": "PAVmed Inc.", "owners": ["Tasso Partners, LLC"], "value": 1014750.0, "watchlist": null}
+{"accession": "0001140361-26-049789", "accepted": "2026-12-29T20:02:09-05:00", "ticker": "XRPN", "issuer": "Evernorth Holdings Inc.", "owners": ["SBI Holdings USA, Inc.", "SBI Holdings, Inc."], "value": 4306954.64, "watchlist": null}
